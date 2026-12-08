@@ -167,7 +167,7 @@
             "image": "SarahGorden.jpg",
             "sofascore": 1025624,
             "dateOfBirthTimestamp": "1992-09-13T00:00:00.000Z",
-            "club": "Angel City FC"
+            "club": "Denver Summit"
         },
         {
             "id": "19",
@@ -4844,7 +4844,7 @@
             "image": "JenniHermoso.png",
             "sofascore": 135781,
             "dateOfBirthTimestamp": "1990-05-09T00:00:00.000Z",
-            "club": "Tigres UANL"
+            "club": "Atlético de Madrid"
         },
         {
             "id": "617",
@@ -4933,7 +4933,7 @@
             "image": "RosellaAyane.jpg",
             "sofascore": 822916,
             "dateOfBirthTimestamp": "1996-03-16T00:00:00.000Z",
-            "club": "Leicester"
+            "club": "Ipswich Town"
         },
         {
             "id": "627",
@@ -4942,7 +4942,7 @@
             "image": "ShelinaZadorsky.jpg",
             "sofascore": 845622,
             "dateOfBirthTimestamp": "1992-10-24T00:00:00.000Z",
-            "club": "West Ham"
+            "club": "AFC Toronto"
         },
         {
             "id": "628",
@@ -6148,7 +6148,7 @@
             "label": "Hal Hershfelt",
             "group": "USA",
             "image": "HalHershfelt.png",
-            "club": "Washington Spirit",
+            "club": "Kansas City",
             "sofascore": 1822837,
             "dateOfBirthTimestamp": "2002-10-03T00:00:00.000Z"
         },
@@ -6225,7 +6225,7 @@
             "label": "Juliane Schmid",
             "group": "Germany",
             "image": "JulianeSchmid.jpg",
-            "club": "Hoffenheim",
+            "club": "Potsdam",
             "sofascore": 1198490,
             "dateOfBirthTimestamp": "2004-07-15T00:00:00.000Z"
         },
