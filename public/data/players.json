@@ -7520,6 +7520,24 @@
             "club": "AIK",
             "sofascore": 962403,
             "dateOfBirthTimestamp": "2000-11-21T00:00:00.00Z"
+        },
+        {
+            "id": "951",
+            "label": "Isa Haas",
+            "group": "Brazil",
+            "image": "IsaHaas.jpg",
+            "club": "América",
+            "sofascore": 1023707,
+            "dateOfBirthTimestamp": "2001-01-20T00:00:00.00Z"
+        },
+        {
+            "id": "952",
+            "label": "Vitória Calhau",
+            "group": "Brazil",
+            "image": "VitoriaCalhau.jpg",
+            "club": "Cruzeiro",
+            "sofascore": 1500977,
+            "dateOfBirthTimestamp": "2000-06-05T00:00:00.00Z"
         }
     ]
 }
