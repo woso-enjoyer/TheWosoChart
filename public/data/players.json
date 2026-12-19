@@ -7538,6 +7538,24 @@
             "club": "Cruzeiro",
             "sofascore": 1500977,
             "dateOfBirthTimestamp": "2000-06-05T00:00:00.00Z"
+        },
+        {
+            "id": "953",
+            "label": "Miyabi Moriya",
+            "group": "Japan",
+            "image": "MiyabiMoriya.jpg",
+            "club": "Utah Royals",
+            "sofascore": 1480340,
+            "dateOfBirthTimestamp": "1996-08-22T00:00:00.00Z"
+        },
+        {
+            "id": "954",
+            "label": "Mina Tanaka",
+            "group": "Japan",
+            "image": "MinaTanaka.jpg",
+            "club": "Utah Royals",
+            "sofascore": 131479,
+            "dateOfBirthTimestamp": "1994-04-28T00:00:00.00Z"
         }
     ]
 }
