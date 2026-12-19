@@ -7502,6 +7502,24 @@
             "id": "948",
             "label": "Saskia Jonasch",
             "group": "Nonplayer"
+        },
+        {
+            "id": "949",
+            "label": "Lineth Beerensteyn",
+            "group": "Netherlands",
+            "image": "LinethBeerensteyn.jpg",
+            "club": "Real Madrid",
+            "sofascore": 886370,
+            "dateOfBirthTimestamp": "1996-10-11T00:00:00.00Z"
+        },
+        {
+            "id": "950",
+            "label": "Dajan Hashemi",
+            "group": "Denmark",
+            "image": "DajanHashemi.jpeg",
+            "club": "AIK",
+            "sofascore": 962403,
+            "dateOfBirthTimestamp": "2000-11-21T00:00:00.00Z"
         }
     ]
 }
